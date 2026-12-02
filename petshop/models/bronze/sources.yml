@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: petshop
+    database: meu-projeto-gcp-516416
+    schema: petshop_bronze
+    tables:
+      - name: atendimentos_bronze
